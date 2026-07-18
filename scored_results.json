@@ -1,0 +1,3639 @@
+[
+  {
+    "user_id": "user_001",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "Restaurant"
+    ],
+    "fraud_score": 1.6600864088252694,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Restaurant",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "ForeignMerchant",
+        "prob": 0.03200595161909638,
+        "log_prob": -3.4418334053792905
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Restaurant",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      }
+    ]
+  },
+  {
+    "user_id": "user_002",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Restaurant",
+      "Grocery",
+      "Fuel",
+      "Fuel"
+    ],
+    "fraud_score": 1.2358792686659574,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Restaurant",
+        "prob": 0.07692800738385808,
+        "log_prob": -2.5648852635254418
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      }
+    ]
+  },
+  {
+    "user_id": "user_003",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "Grocery",
+      "Fuel"
+    ],
+    "fraud_score": 1.4391530972584852,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      }
+    ]
+  },
+  {
+    "user_id": "user_004",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "OnlineShopping",
+      "Fuel",
+      "Restaurant",
+      "Fuel",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "Suspicious"
+    ],
+    "fraud_score": 1.6889561202736425,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      },
+      {
+        "from": "Fuel",
+        "to": "Restaurant",
+        "prob": 0.07692800738385808,
+        "log_prob": -2.5648852635254418
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "ForeignMerchant",
+        "prob": 0.03200595161909638,
+        "log_prob": -3.4418334053792905
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Suspicious",
+        "prob": 0.13513294422827496,
+        "log_prob": -2.0014962130523166
+      }
+    ]
+  },
+  {
+    "user_id": "user_005",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Fuel",
+      "Grocery",
+      "Fuel"
+    ],
+    "fraud_score": 1.3001373004926953,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Grocery",
+        "prob": 0.07144387317909169,
+        "log_prob": -2.6388431280507683
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      }
+    ]
+  },
+  {
+    "user_id": "user_006",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Restaurant",
+      "Grocery",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "Restaurant",
+      "Grocery",
+      "Restaurant"
+    ],
+    "fraud_score": 1.8628206393892097,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "LuxuryPurchase",
+        "prob": 0.024006463586330476,
+        "log_prob": -3.7294321687961585
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Restaurant",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      }
+    ]
+  },
+  {
+    "user_id": "user_007",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "OnlineShopping"
+    ],
+    "fraud_score": 1.1792654713306747,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      }
+    ]
+  },
+  {
+    "user_id": "user_008",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Restaurant",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery"
+    ],
+    "fraud_score": 1.2458368488837868,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      }
+    ]
+  },
+  {
+    "user_id": "user_009",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "Fuel"
+    ],
+    "fraud_score": 1.1410367899907559,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      }
+    ]
+  },
+  {
+    "user_id": "user_010",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "ForeignMerchant",
+      "LuxuryPurchase"
+    ],
+    "fraud_score": 1.3137297369914134,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      }
+    ]
+  },
+  {
+    "user_id": "user_011",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "OnlineShopping"
+    ],
+    "fraud_score": 1.4600823688495725,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      }
+    ]
+  },
+  {
+    "user_id": "user_012",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Fuel",
+      "LuxuryPurchase",
+      "Suspicious",
+      "OnlineShopping"
+    ],
+    "fraud_score": 1.5293112389300723,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "LuxuryPurchase",
+        "prob": 0.03847041329094452,
+        "log_prob": -3.257865819074588
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Suspicious",
+        "to": "OnlineShopping",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      }
+    ]
+  },
+  {
+    "user_id": "user_013",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping"
+    ],
+    "fraud_score": 1.2052854026340467,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      }
+    ]
+  },
+  {
+    "user_id": "user_014",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "Suspicious",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Fuel",
+      "Restaurant",
+      "Fuel"
+    ],
+    "fraud_score": 1.7267693467775862,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Suspicious",
+        "prob": 0.025651215259973336,
+        "log_prob": -3.6631643299312215
+      },
+      {
+        "from": "Suspicious",
+        "to": "OnlineShopping",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      },
+      {
+        "from": "Fuel",
+        "to": "Restaurant",
+        "prob": 0.07692800738385808,
+        "log_prob": -2.5648852635254418
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      }
+    ]
+  },
+  {
+    "user_id": "user_015",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Restaurant",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Restaurant",
+      "Grocery"
+    ],
+    "fraud_score": 1.3372638389860227,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Restaurant",
+        "prob": 0.07692800738385808,
+        "log_prob": -2.5648852635254418
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      }
+    ]
+  },
+  {
+    "user_id": "user_016",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "ForeignMerchant",
+      "Fuel",
+      "Fuel",
+      "Grocery"
+    ],
+    "fraud_score": 1.5229397749803621,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "ForeignMerchant",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Fuel",
+        "prob": 0.05406939040207522,
+        "log_prob": -2.917487049887487
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      }
+    ]
+  },
+  {
+    "user_id": "user_017",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "OnlineShopping",
+      "Fuel",
+      "Restaurant",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Fuel",
+      "Grocery",
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "Restaurant"
+    ],
+    "fraud_score": 1.7196268303800424,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      },
+      {
+        "from": "Fuel",
+        "to": "Restaurant",
+        "prob": 0.07692800738385808,
+        "log_prob": -2.5648852635254418
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      }
+    ]
+  },
+  {
+    "user_id": "user_018",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Fuel"
+    ],
+    "fraud_score": 1.4245348880279274,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Grocery",
+        "prob": 0.07144387317909169,
+        "log_prob": -2.6388431280507683
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      }
+    ]
+  },
+  {
+    "user_id": "user_019",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Restaurant",
+      "Grocery",
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Restaurant",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery",
+      "Grocery"
+    ],
+    "fraud_score": 1.2841865540287696,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      }
+    ]
+  },
+  {
+    "user_id": "user_020",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Grocery",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "Restaurant",
+      "Restaurant",
+      "Fuel",
+      "Grocery"
+    ],
+    "fraud_score": 1.4573440475859292,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "LuxuryPurchase",
+        "prob": 0.024006463586330476,
+        "log_prob": -3.7294321687961585
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Restaurant",
+        "prob": 0.027048205793341974,
+        "log_prob": -3.610134605156
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      }
+    ]
+  },
+  {
+    "user_id": "user_021",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "Grocery",
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "Grocery",
+      "OnlineShopping"
+    ],
+    "fraud_score": 1.7997810576071183,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      }
+    ]
+  },
+  {
+    "user_id": "user_022",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "LuxuryPurchase",
+      "Suspicious",
+      "Suspicious",
+      "OnlineShopping",
+      "Restaurant",
+      "OnlineShopping",
+      "Restaurant"
+    ],
+    "fraud_score": 1.9975399003950396,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "LuxuryPurchase",
+        "prob": 0.03847041329094452,
+        "log_prob": -3.257865819074588
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Suspicious",
+        "to": "Suspicious",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "Suspicious",
+        "to": "OnlineShopping",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      }
+    ]
+  },
+  {
+    "user_id": "user_023",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Fuel",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "Grocery",
+      "Fuel",
+      "Suspicious",
+      "Fuel",
+      "Fuel",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Restaurant"
+    ],
+    "fraud_score": 1.8028392393762183,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "ForeignMerchant",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Grocery",
+        "prob": 0.027048205793341974,
+        "log_prob": -3.610134605156
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Suspicious",
+        "prob": 0.025651215259973336,
+        "log_prob": -3.6631643299312215
+      },
+      {
+        "from": "Suspicious",
+        "to": "Fuel",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "OnlineShopping",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      }
+    ]
+  },
+  {
+    "user_id": "user_024",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "OnlineShopping",
+      "OnlineShopping",
+      "ForeignMerchant",
+      "Suspicious",
+      "LuxuryPurchase",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "LuxuryPurchase"
+    ],
+    "fraud_score": 1.637156161530173,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "OnlineShopping",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Suspicious",
+        "prob": 0.13513294422827496,
+        "log_prob": -2.0014962130523166
+      },
+      {
+        "from": "Suspicious",
+        "to": "LuxuryPurchase",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "ForeignMerchant",
+        "prob": 0.07144387317909169,
+        "log_prob": -2.6388431280507683
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      }
+    ]
+  },
+  {
+    "user_id": "user_025",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Fuel",
+      "Grocery"
+    ],
+    "fraud_score": 1.17062033012419,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      }
+    ]
+  },
+  {
+    "user_id": "user_026",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "OnlineShopping",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Fuel"
+    ],
+    "fraud_score": 1.2341444070571772,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      }
+    ]
+  },
+  {
+    "user_id": "user_027",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "ForeignMerchant",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "LuxuryPurchase",
+      "OnlineShopping"
+    ],
+    "fraud_score": 1.7229993050648142,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "ForeignMerchant",
+        "prob": 0.07144387317909169,
+        "log_prob": -2.6388431280507683
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "OnlineShopping",
+        "prob": 0.05406939040207522,
+        "log_prob": -2.917487049887487
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "ForeignMerchant",
+        "prob": 0.03200595161909638,
+        "log_prob": -3.4418334053792905
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      }
+    ]
+  },
+  {
+    "user_id": "user_028",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Restaurant",
+      "Restaurant",
+      "Fuel",
+      "LuxuryPurchase",
+      "LuxuryPurchase"
+    ],
+    "fraud_score": 1.5652819446425532,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Restaurant",
+        "prob": 0.07692800738385808,
+        "log_prob": -2.5648852635254418
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "LuxuryPurchase",
+        "prob": 0.03847041329094452,
+        "log_prob": -3.257865819074588
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "LuxuryPurchase",
+        "prob": 0.39278063410454156,
+        "log_prob": -0.9345040058950659
+      }
+    ]
+  },
+  {
+    "user_id": "user_029",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery"
+    ],
+    "fraud_score": 1.1875225272461052,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      }
+    ]
+  },
+  {
+    "user_id": "user_030",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery",
+      "Grocery"
+    ],
+    "fraud_score": 1.2075669406737966,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "OnlineShopping",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      }
+    ]
+  },
+  {
+    "user_id": "user_031",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Grocery",
+      "Fuel",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "Suspicious",
+      "ForeignMerchant",
+      "Suspicious",
+      "Fraud"
+    ],
+    "fraud_score": 1.3404387587937114,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "ForeignMerchant",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Suspicious",
+        "prob": 0.13513294422827496,
+        "log_prob": -2.0014962130523166
+      },
+      {
+        "from": "Suspicious",
+        "to": "ForeignMerchant",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Suspicious",
+        "prob": 0.13513294422827496,
+        "log_prob": -2.0014962130523166
+      },
+      {
+        "from": "Suspicious",
+        "to": "Fraud",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      }
+    ]
+  },
+  {
+    "user_id": "user_032",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Grocery",
+      "Restaurant"
+    ],
+    "fraud_score": 1.1278259443076413,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      }
+    ]
+  },
+  {
+    "user_id": "user_033",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Grocery",
+      "Fuel",
+      "Fuel",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Fuel"
+    ],
+    "fraud_score": 1.5448990802826512,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "OnlineShopping",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Fuel",
+        "prob": 0.0886112798703929,
+        "log_prob": -2.423496117167708
+      }
+    ]
+  },
+  {
+    "user_id": "user_034",
+    "label": "normal",
+    "sequence": [
+      "Grocery",
+      "Restaurant",
+      "OnlineShopping",
+      "Suspicious",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "OnlineShopping",
+      "LuxuryPurchase"
+    ],
+    "fraud_score": 1.9882860999425693,
+    "transitions": [
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Suspicious",
+        "prob": 0.0126696030781693,
+        "log_prob": -4.3685496128296855
+      },
+      {
+        "from": "Suspicious",
+        "to": "ForeignMerchant",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "OnlineShopping",
+        "prob": 0.05406939040207522,
+        "log_prob": -2.917487049887487
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      }
+    ]
+  },
+  {
+    "user_id": "user_035",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Grocery",
+      "OnlineShopping",
+      "OnlineShopping",
+      "OnlineShopping",
+      "Restaurant",
+      "OnlineShopping",
+      "Restaurant",
+      "Grocery"
+    ],
+    "fraud_score": 1.3827384809228482,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "OnlineShopping",
+        "prob": 0.1040013439139895,
+        "log_prob": -2.2633514576743567
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      }
+    ]
+  },
+  {
+    "user_id": "user_036",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "ForeignMerchant",
+      "Suspicious",
+      "Suspicious",
+      "Suspicious",
+      "ForeignMerchant"
+    ],
+    "fraud_score": 1.6510599984275933,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "ForeignMerchant",
+        "prob": 0.03200595161909638,
+        "log_prob": -3.4418334053792905
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Suspicious",
+        "prob": 0.13513294422827496,
+        "log_prob": -2.0014962130523166
+      },
+      {
+        "from": "Suspicious",
+        "to": "Suspicious",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "Suspicious",
+        "to": "Suspicious",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "Suspicious",
+        "to": "ForeignMerchant",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      }
+    ]
+  },
+  {
+    "user_id": "user_037",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Restaurant",
+      "Grocery",
+      "Fuel",
+      "Grocery",
+      "Fuel"
+    ],
+    "fraud_score": 1.264487015221145,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      }
+    ]
+  },
+  {
+    "user_id": "user_038",
+    "label": "normal",
+    "sequence": [
+      "Restaurant",
+      "OnlineShopping",
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Restaurant",
+      "Grocery",
+      "Grocery",
+      "Restaurant",
+      "Grocery",
+      "Restaurant"
+    ],
+    "fraud_score": 1.4353858958061356,
+    "transitions": [
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      }
+    ]
+  },
+  {
+    "user_id": "user_039",
+    "label": "normal",
+    "sequence": [
+      "Fuel",
+      "Grocery",
+      "Grocery",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "Restaurant",
+      "OnlineShopping",
+      "LuxuryPurchase",
+      "Suspicious"
+    ],
+    "fraud_score": 1.8760510687099512,
+    "transitions": [
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Grocery",
+        "prob": 0.43997984129015744,
+        "log_prob": -0.821026368369023
+      },
+      {
+        "from": "Grocery",
+        "to": "LuxuryPurchase",
+        "prob": 0.024006463586330476,
+        "log_prob": -3.7294321687961585
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "OnlineShopping",
+        "prob": 0.1694854934924078,
+        "log_prob": -1.7749879399397497
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "LuxuryPurchase",
+        "prob": 0.10126822600243016,
+        "log_prob": -2.2899825792947817
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      }
+    ]
+  },
+  {
+    "user_id": "user_040",
+    "label": "normal",
+    "sequence": [
+      "OnlineShopping",
+      "Restaurant",
+      "Grocery",
+      "Restaurant",
+      "Restaurant",
+      "Fuel",
+      "ForeignMerchant",
+      "Fuel",
+      "Fuel",
+      "Grocery",
+      "Fuel"
+    ],
+    "fraud_score": 1.7053138872532774,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Restaurant",
+        "prob": 0.13923906439854195,
+        "log_prob": -1.9715629354054702
+      },
+      {
+        "from": "Restaurant",
+        "to": "Grocery",
+        "prob": 0.32200718546637747,
+        "log_prob": -1.1331814185737337
+      },
+      {
+        "from": "Grocery",
+        "to": "Restaurant",
+        "prob": 0.14399878407781905,
+        "log_prob": -1.9379504233458207
+      },
+      {
+        "from": "Restaurant",
+        "to": "Restaurant",
+        "prob": 0.30506033080260303,
+        "log_prob": -1.1872457160255612
+      },
+      {
+        "from": "Restaurant",
+        "to": "Fuel",
+        "prob": 0.20337920281995658,
+        "log_prob": -1.5926830482848244
+      },
+      {
+        "from": "Fuel",
+        "to": "ForeignMerchant",
+        "prob": 0.05128961132191571,
+        "log_prob": -2.97026705565772
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Fuel",
+        "prob": 0.05406939040207522,
+        "log_prob": -2.917487049887487
+      },
+      {
+        "from": "Fuel",
+        "to": "Fuel",
+        "prob": 0.3076735719413394,
+        "log_prob": -1.178715889386237
+      },
+      {
+        "from": "Fuel",
+        "to": "Grocery",
+        "prob": 0.44868475028202237,
+        "log_prob": -0.8014347530229883
+      },
+      {
+        "from": "Grocery",
+        "to": "Fuel",
+        "prob": 0.2559916165365417,
+        "log_prob": -1.362610582942933
+      }
+    ]
+  },
+  {
+    "user_id": "user_041",
+    "label": "fraud",
+    "sequence": [
+      "OnlineShopping",
+      "Suspicious",
+      "Fraud"
+    ],
+    "fraud_score": 3.426561603413881,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Suspicious",
+        "prob": 0.0126696030781693,
+        "log_prob": -4.3685496128296855
+      },
+      {
+        "from": "Suspicious",
+        "to": "Fraud",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      }
+    ]
+  },
+  {
+    "user_id": "user_042",
+    "label": "fraud",
+    "sequence": [
+      "OnlineShopping",
+      "OnlineShopping",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "OnlineShopping",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "Suspicious"
+    ],
+    "fraud_score": 1.9501759231988527,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "OnlineShopping",
+        "prob": 0.41769187930336177,
+        "log_prob": -0.8730112491251131
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "OnlineShopping",
+        "prob": 0.24996429591545274,
+        "log_prob": -1.386437187657304
+      },
+      {
+        "from": "OnlineShopping",
+        "to": "ForeignMerchant",
+        "prob": 0.06329738760631837,
+        "log_prob": -2.759911220726002
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      }
+    ]
+  },
+  {
+    "user_id": "user_043",
+    "label": "fraud",
+    "sequence": [
+      "OnlineShopping",
+      "Grocery",
+      "Suspicious",
+      "Suspicious",
+      "Fraud"
+    ],
+    "fraud_score": 4.334438623408628,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Grocery",
+        "prob": 0.17720990279465373,
+        "log_prob": -1.7304203575269805
+      },
+      {
+        "from": "Grocery",
+        "to": "Suspicious",
+        "prob": 7.999488032765903e-06,
+        "log_prob": -11.736133014236525
+      },
+      {
+        "from": "Suspicious",
+        "to": "Suspicious",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "Suspicious",
+        "to": "Fraud",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      }
+    ]
+  },
+  {
+    "user_id": "user_044",
+    "label": "fraud",
+    "sequence": [
+      "LuxuryPurchase",
+      "Suspicious",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "Fraud"
+    ],
+    "fraud_score": 2.6641861715155732,
+    "transitions": [
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Suspicious",
+        "to": "ForeignMerchant",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Fraud",
+        "prob": 2.7021184608733246e-05,
+        "log_prob": -10.51888938447122
+      }
+    ]
+  },
+  {
+    "user_id": "user_045",
+    "label": "fraud",
+    "sequence": [
+      "ForeignMerchant",
+      "ForeignMerchant",
+      "Suspicious",
+      "Fraud"
+    ],
+    "fraud_score": 1.7004738800784815,
+    "transitions": [
+      {
+        "from": "ForeignMerchant",
+        "to": "ForeignMerchant",
+        "prob": 0.5404507133592736,
+        "log_prob": -0.6153518331850508
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "Suspicious",
+        "prob": 0.13513294422827496,
+        "log_prob": -2.0014962130523166
+      },
+      {
+        "from": "Suspicious",
+        "to": "Fraud",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      }
+    ]
+  },
+  {
+    "user_id": "user_046",
+    "label": "fraud",
+    "sequence": [
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "Suspicious",
+      "LuxuryPurchase",
+      "ForeignMerchant",
+      "LuxuryPurchase",
+      "ForeignMerchant"
+    ],
+    "fraud_score": 2.2723700723761935,
+    "transitions": [
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Suspicious",
+        "to": "LuxuryPurchase",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "ForeignMerchant",
+        "prob": 0.07144387317909169,
+        "log_prob": -2.6388431280507683
+      },
+      {
+        "from": "ForeignMerchant",
+        "to": "LuxuryPurchase",
+        "prob": 0.16215412883700822,
+        "log_prob": -1.8192079834817074
+      },
+      {
+        "from": "LuxuryPurchase",
+        "to": "ForeignMerchant",
+        "prob": 0.07144387317909169,
+        "log_prob": -2.6388431280507683
+      }
+    ]
+  },
+  {
+    "user_id": "user_047",
+    "label": "fraud",
+    "sequence": [
+      "OnlineShopping",
+      "Fraud"
+    ],
+    "fraud_score": 11.277304392144906,
+    "transitions": [
+      {
+        "from": "OnlineShopping",
+        "to": "Fraud",
+        "prob": 1.2656946132037266e-05,
+        "log_prob": -11.277304392144906
+      }
+    ]
+  },
+  {
+    "user_id": "user_048",
+    "label": "fraud",
+    "sequence": [
+      "LuxuryPurchase",
+      "Suspicious",
+      "Suspicious",
+      "Suspicious",
+      "Fraud"
+    ],
+    "fraud_score": 1.8728433167345182,
+    "transitions": [
+      {
+        "from": "LuxuryPurchase",
+        "to": "Suspicious",
+        "prob": 0.1071479577263639,
+        "log_prob": -2.233544617194134
+      },
+      {
+        "from": "Suspicious",
+        "to": "Suspicious",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "Suspicious",
+        "to": "Suspicious",
+        "prob": 0.24991672218520988,
+        "log_prob": -1.3866275278729308
+      },
+      {
+        "from": "Suspicious",
+        "to": "Fraud",
+        "prob": 0.08336109260493005,
+        "log_prob": -2.484573593998077
+      }
+    ]
+  }
+]
